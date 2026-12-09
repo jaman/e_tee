@@ -287,7 +287,7 @@ defmodule ETee.Emulator do
       emulator
     else
       size = min(byte_size(text), available)
-      <<run::binary-size(size), rest::binary>> = text
+      <<run::binary-size(^size), rest::binary>> = text
 
       emulator = %{emulator | grid: Grid.put_run(emulator.grid, row, col, run, emulator.style)}
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.1]
+
+### Fixed
+
+- Compiles without warnings on Elixir 1.20: the sizes in the parser's and the emulator's binary patterns are pinned.
+
 ## [0.1.0]
 
 First release.

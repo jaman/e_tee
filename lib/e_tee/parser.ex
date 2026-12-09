@@ -73,7 +73,7 @@ defmodule ETee.Parser do
         ground_control(parser, byte, rest, events)
 
       length ->
-        <<run::binary-size(length), rest::binary>> = input
+        <<run::binary-size(^length), rest::binary>> = input
         {text, held} = split_incomplete_utf8(run, rest)
         events = if text == <<>>, do: events, else: [{:print, sanitize(text)} | events]
         run(%{parser | utf8: held}, rest, events)
